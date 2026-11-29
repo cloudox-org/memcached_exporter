@@ -3,9 +3,9 @@
 %global group prometheus
 
 Name: memcached_exporter
-Version: 0.17.0
+Version: 0.18.0
 Release: 1%{?dist}
-Summary: Memcached stats exporter for Prometheus.
+Summary: Prometheus exporter for Memcached metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/memcached_exporter
 
@@ -54,7 +54,12 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Fri Sep 04 2026 Ivan Garcia <igarcia@cloudox.org> - 0.17.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.18.0-1
+- Update to 0.18.0
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- [FEATURE] Export get_expired, get_flushed, extstore get and recache, unfetched,
+  evicted_active, and slab rebalancer stats #347
+* Fri Sep 04 2026 Ivan Garcia <igarcia@cloudox.org> - 0.17.0-1
 - Update to 0.17.0
-* Mon Apr 13 2026 Ivan Garcia <igarcia@cloudox.org> - 0.16.0
+* Mon Apr 13 2026 Ivan Garcia <igarcia@cloudox.org> - 0.16.0-1
 - Initial packaging for the 0.16.0 branch
